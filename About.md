@@ -14,4 +14,9 @@ We have designed an ATM stimulation system which helps the users to perform vari
 
 The Project has following modules:
 
-1.Welcome panel-Displays the 
+1.Welcome panel-Displays all features of the ATM
+2.Withdraw panel-To withdraw money from the account
+3.Deposit panel-To deposit money into account
+4.Balance Enquiry-To get details from the account
+5.Transfer-To transfer funds from one account to another
+6.Bill Payment-To pay the bill
