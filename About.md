@@ -11,3 +11,7 @@ We have designed an ATM stimulation system which helps the users to perform vari
 * BID
 * AMOTP
 * UID
+
+The Project has following modules:
+
+1.Welcome panel-Displays the 
