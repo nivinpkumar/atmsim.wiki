@@ -1,0 +1,2 @@
+# ATM Stimulation System 
+We have designed an ATM stimulation system which helps the users to perform various actions such as Deposit,Withdrawl of money. The user also a privelage of fund tranfer to another account maintained in the same or different bank
